@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/harisankar-s/.github/blob/main/SECURITY.md
+    about: Please report security issues privately, not as a public issue.
+  - name: 1:1 guidance
+    url: https://topmate.io/harisankar_sivankutty
+    about: Book a session for data engineering, AI architecture or career questions.
